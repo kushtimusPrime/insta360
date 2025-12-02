@@ -1,0 +1,3 @@
+src/insta360.egg-info/
+src/insta360/__pycache__/
+src/insta360/_camera_sdk.cpython-312-x86_64-linux-gnu.so
