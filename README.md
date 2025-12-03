@@ -48,7 +48,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## USB Permission Setup for Insta360 Cameras
 
-When working with Insta360 cameras on Linux systems, you might encounter permission issues that prevent accessing the camera without sudo privileges. Below are instructions to set up proper USB device permissions using udev rules.
+When working with Insta360 cameras on Linux systems, you might encounter permission issues that prevent accessing the camera without sudo privileges. Below are instructions to set up proper USB device permissions using udev rules. It's also important to make sure the camera is in USB Android Mode. See [Insta360 Documentation](https://github.com/Insta360Develop/Desktop-CameraSDK-Cpp/tree/master?tab=readme-ov-file#Environment-Setup) for details.
 
 ### Setting up udev rules
 
